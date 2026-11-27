@@ -104,20 +104,8 @@ button {
 }
 
 .brand-mark {
-  display: grid;
-  width: 37px;
-  height: 37px;
-  place-items: center;
-  border: 1px solid rgba(241, 124, 172, 0.46);
-  border-radius: 11px;
-  background:
-    radial-gradient(circle at 28% 20%, rgba(241, 124, 172, 0.34), transparent 52%),
-    linear-gradient(145deg, #352033, #1a1925 72%);
-  box-shadow: 0 0 24px rgba(220, 78, 137, 0.14);
-  color: var(--pink-light);
-  font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -0.08em;
+  display: block;
+  flex: 0 0 auto;
 }
 
 .brand-name,
@@ -1006,13 +994,6 @@ p {
   padding-top: 24px;
   padding-bottom: 24px;
   border-top: 1px solid var(--line);
-}
-
-.brand-mark-small {
-  width: 31px;
-  height: 31px;
-  border-radius: 9px;
-  font-size: 17px;
 }
 
 .footer-brand strong {
